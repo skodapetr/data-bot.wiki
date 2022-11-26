@@ -1,4 +1,4 @@
-This page collect information about existing data catalogs. 
+This page collect information about existing solutions. 
 The tools are sorted alphabetically.
 
 ## [Aggua](www.aggua.io)
