@@ -1,6 +1,9 @@
 This page collect information about existing solutions. 
 The tools are sorted alphabetically.
 
+Websites with similar, better, related content:
+* [Cataloging Data Catalogs](https://seattledataguy.substack.com/p/cataloging-data-catalogs) is behind a paywall
+
 ## [Aggua](www.aggua.io)
 
 ## [Alation](https://www.alation.com/)
